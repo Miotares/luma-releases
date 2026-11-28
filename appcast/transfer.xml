@@ -3,6 +3,158 @@
   <channel>
     <title>Luma Transfer</title>
     <item>
+      <title>1.5.0</title>
+      <pubDate>Sat, 28 Nov 2026 20:05:40 GMT</pubDate>
+      <sparkle:version>533</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;Luma for Mac 1.5.0&lt;/h2&gt;
+&lt;h3&gt;Queue, Lyrics and Technical Details in One Column&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the right of the window, the queue, lyrics and Technical Details can now be open at the same time, one under the other in a column. Drag the dividers to set their height, and drag a panel by its header onto another to change the order. Luma remembers the order, the heights and the width.&lt;/li&gt;
+&lt;li&gt;Show and hide them with the buttons in the now-playing bar or in the View menu: Queue (⌥⌘Q), Lyrics (⌥⌘L), Technical Details (⌥⌘I). Each panel closes with the small cross in its header.&lt;/li&gt;
+&lt;li&gt;Behind the column, the playing song's cover shows softly, the way you chose under Settings ▸ Appearance ▸ Background.&lt;/li&gt;
+&lt;li&gt;In the open player, Technical Details are now a panel beside the cover, like the lyrics and the queue.&lt;/li&gt;
+&lt;li&gt;Turn on Technical Details under Settings ▸ Playback ▸ Advanced.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Animated Covers&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;When an album's folder holds a short video such as cover.mp4, it loops in place of the cover, at the top of the album page and in the open player. Luma doesn't copy or change anything.&lt;/li&gt;
+&lt;li&gt;Luma takes .mp4, .m4v or .mov videos up to 60 seconds and 300 MB, named cover, folder, front, animated, motion or artwork. For an album split into folders like "CD1" and "CD2", the video in the folder above counts. A new video shows up the next time you open the album, without refreshing the library.&lt;/li&gt;
+&lt;li&gt;Turn them on or off under Settings ▸ Appearance ▸ Animated Covers, separately for the player and for albums. In Low Power Mode, with Reduce Motion and when your Mac runs very warm, the cover stands still.&lt;/li&gt;
+&lt;li&gt;Luma doesn't turn a regular cover into an animation. You bring the video yourself.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Lyrics&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Lyrics timed word by word (Enhanced LRC or TTML) light up one word at a time as they're sung.&lt;/li&gt;
+&lt;li&gt;When a new line comes, the lines glide on calmly instead of jumping as one block. If you make the column wider or narrower, the current line stays in place.&lt;/li&gt;
+&lt;li&gt;When several lyrics files sit next to a song, Luma takes the most precise one: word by word before line by line before plain text.&lt;/li&gt;
+&lt;li&gt;Scrolling ends at the last line. When a song runs on for more than five seconds after it, the waiting dots appear, as in an instrumental break.&lt;/li&gt;
+&lt;li&gt;TTML in a text file or in the lyrics tag now shows as lyrics instead of code. An LRC file with the same time on every line shows as plain text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Controls&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The space bar now plays and pauses everywhere in Luma, whatever is selected. Only while you type in a text field and in dialogs does it stay a space.&lt;/li&gt;
+&lt;li&gt;Settings ▸ General ▸ Show at Launch has a new choice, "Last Opened": Luma starts where you left off, for example in Albums, Artists, Songs, Playlists or Statistics. It doesn't remember a single album or playlist.&lt;/li&gt;
+&lt;li&gt;"Learn more" in Settings and in the info windows opens the matching help article.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Library and Playlists&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;"Add Songs" is now a proper Mac window: the search field and a sort menu at the top, for example "Recently Added" to find songs you just added, a checkbox, the length and "Already in Playlist" in each row, and the count at the bottom. Esc cancels, Return adds.&lt;/li&gt;
+&lt;li&gt;"Select All" now takes every song in your library even without a search, in the order shown. The same goes for "Choose Albums" in collections.&lt;/li&gt;
+&lt;li&gt;"Add to Playlist" now works for whole playlists too, in a playlist's menu and in the sidebar. Songs already in the target are skipped. "New Playlist…" makes a copy.&lt;/li&gt;
+&lt;li&gt;"Add to Playlist" ends with "New Playlist…", even before you have a playlist.&lt;/li&gt;
+&lt;li&gt;Below the last song of an album page you'll find the release date, the number of songs with the running time, and the label or copyright from the tags. The genre now always shows in the album header, and its setting is gone.&lt;/li&gt;
+&lt;li&gt;The artist page shows a round picture made from the first album's cover.&lt;/li&gt;
+&lt;li&gt;The "Color" background is darker and richer, in the player and on the pages.&lt;/li&gt;
+&lt;li&gt;Songs with a clean tag show a C, just as explicit songs show an E. Albums Luma reads in from now on carry a mark too: E if one song is explicit, otherwise C if one is clean.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sharper Covers&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Luma now stores covers from your music files at up to 2048 pixels instead of 1024 at most, so they stay sharp in the player across the whole window.&lt;/li&gt;
+&lt;li&gt;Older covers get sharper as soon as their song plays, a few seconds after it starts and not in Low Power Mode. Covers you picked yourself stay as they are.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Luma Transfer&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The window is rebuilt: the device you're sending to sits at the top, with its connection (USB or Wi-Fi) and what's happening right now. With more than one device around, pick another with "Switch Device". One card shows the progress and, at the end, the outcome.&lt;/li&gt;
+&lt;li&gt;Your songs sit in the groups Problems, To Send and Done, and each one folds away. If you stop a transfer, the songs not sent yet go back to "To Send". "Send the Rest" picks up from there, and "Try Again" sends failed songs once more.&lt;/li&gt;
+&lt;li&gt;Each row shows whether lyrics and an animated cover go along. Hover over it to see the file names.&lt;/li&gt;
+&lt;li&gt;Files that go with no song are listed under "Stays on the Mac", each with the reason, for example a lyrics file with no matching song.&lt;/li&gt;
+&lt;li&gt;Animated covers now go to the iPhone, one per album folder, also as GIF or WebP. A song you re-tagged on the Mac is sent again and updated on the iPhone, and the list shows "Updated". Both need Luma 2.2 or later on the iPhone.&lt;/li&gt;
+&lt;li&gt;An iPhone that's on the cable and on the same Wi-Fi shows up only once (with Luma 2.1.3 or later on the iPhone).&lt;/li&gt;
+&lt;li&gt;The window is in the Luma Transfer app and in Luma for Mac under File ▸ Send to iPhone with Luma Transfer…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Improved and Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Pausing, skipping and stopping no longer click: Luma fades out in an instant.&lt;/li&gt;
+&lt;li&gt;After a pause, Luma picks up exactly where you stopped instead of repeating a short bit.&lt;/li&gt;
+&lt;li&gt;In full screen, the page titles, the search field and the page buttons no longer disappear under an empty bar.&lt;/li&gt;
+&lt;li&gt;Under "Recently Searched", a cover turns into a play button when you hover over it, just like in the search results.&lt;/li&gt;
+&lt;li&gt;Large playlists: adding thousands of songs at once runs in the background, and Luma stays usable meanwhile. Removing and reordering are faster, and liking no longer slows down when you have very large playlists. Import Data… restores a backup with large playlists much faster.&lt;/li&gt;
+&lt;li&gt;Songs and Genres: liking and pausing no longer stutter, even in very large libraries.&lt;/li&gt;
+&lt;li&gt;When you rename an album's folder, the album keeps its places in collections and the cover you picked as you refresh the library. When an album artist changes, the old artist disappears. Luma also clears out empty artists with "0 albums" left by earlier versions the next time it reads your folders.&lt;/li&gt;
+&lt;li&gt;When a tag appears twice in a file, for example two artists, the first value now wins in every format.&lt;/li&gt;
+&lt;li&gt;Switching to another part of the library in the sidebar no longer leaves a page you had open on screen.&lt;/li&gt;
+&lt;li&gt;Keys typed in the Settings, license or equalizer windows no longer trigger commands of the main window. Return in the license field works again.&lt;/li&gt;
+&lt;li&gt;If your Mac is set to a language Luma doesn't speak, such as Italian or Portuguese, Luma and Luma Transfer now show up in English instead of German.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In this version, Luma Transfer gets the new window with lyrics and animated covers in the list, animated covers for the iPhone, and English for languages it doesn't speak.&lt;/p&gt;
+&lt;p&gt;Feedback and bug reports are welcome on the &lt;a href="https://suenavus.com/luma/help/"&gt;help page&lt;/a&gt;.&lt;/p&gt;</description>
+      <description xml:lang="de">&lt;h2&gt;Luma für Mac 1.5.0&lt;/h2&gt;
+&lt;h3&gt;Warteschlange, Lyrics und Technische Details in einer Spalte&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Rechts im Fenster können Warteschlange, Lyrics und Technische Details jetzt gleichzeitig offen sein, untereinander in einer Spalte. Die Höhe stellst du an den Trennlinien ein, die Reihenfolge änderst du, indem du ein Feld an seinem Kopf auf ein anderes ziehst. Luma merkt sich Reihenfolge, Höhen und Breite.&lt;/li&gt;
+&lt;li&gt;Ein- und ausblenden mit den Tasten in der Wiedergabeleiste oder im Menü Ansicht: Warteschlange (⌥⌘Q), Lyrics (⌥⌘L), Technische Details (⌥⌘I). Jedes Feld schließt du mit dem kleinen Kreuz in seinem Kopf.&lt;/li&gt;
+&lt;li&gt;Hinter der Spalte liegt leise das Cover des laufenden Songs, so wie unter Einstellungen ▸ Darstellung ▸ Hintergrund gewählt.&lt;/li&gt;
+&lt;li&gt;Im offenen Player sind die Technischen Details jetzt ein Feld neben dem Cover, wie Lyrics und Warteschlange.&lt;/li&gt;
+&lt;li&gt;Technische Details schaltest du unter Einstellungen ▸ Wiedergabe ▸ Erweitert ein.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Animierte Cover&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Liegt im Ordner eines Albums ein kurzes Video wie cover.mp4, läuft es in Schleife anstelle des Covers, oben auf der Albumseite und im offenen Player. Luma kopiert und verändert dabei nichts.&lt;/li&gt;
+&lt;li&gt;Luma nimmt Videos als .mp4, .m4v oder .mov bis 60 Sekunden und 300 MB, mit Namen wie cover, folder, front, animated, motion oder artwork. Liegt ein Album in Ordnern wie „CD1“ und „CD2“, gilt das Video im Ordner darüber. Ein neues Video erscheint beim nächsten Öffnen des Albums, ohne die Mediathek zu aktualisieren.&lt;/li&gt;
+&lt;li&gt;Ein- und ausschalten unter Einstellungen ▸ Darstellung ▸ Animierte Cover, getrennt für Player und Alben. Im Energiesparmodus, bei „Bewegung reduzieren“ und wenn der Mac sehr warm ist, steht das Cover still.&lt;/li&gt;
+&lt;li&gt;Luma macht aus einem normalen Cover keine Animation. Das Video bringst du selbst mit.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Lyrics&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Songtexte mit Zeiten für jedes Wort (Enhanced LRC oder TTML) leuchten Wort für Wort auf, während sie gesungen werden.&lt;/li&gt;
+&lt;li&gt;Bei einer neuen Zeile gleiten die Zeilen ruhig weiter, statt als Block zu springen. Ziehst du die Spalte breiter oder schmaler, bleibt die laufende Zeile an ihrem Platz.&lt;/li&gt;
+&lt;li&gt;Liegen mehrere Lyrics-Dateien neben einem Song, nimmt Luma die genaueste: Wort für Wort vor Zeile für Zeile vor einfachem Text.&lt;/li&gt;
+&lt;li&gt;Das Scrollen endet an der letzten Zeile. Läuft ein Song danach noch mehr als fünf Sekunden, erscheinen die Wartepunkte wie bei einem Instrumentalteil.&lt;/li&gt;
+&lt;li&gt;TTML in einer Textdatei oder im Lyrics-Tag erscheint als Songtext statt als Code. Eine LRC-Datei mit derselben Zeit auf jeder Zeile zeigt Luma als normalen Text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Bedienung&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Die Leertaste spielt und pausiert jetzt überall in Luma, egal, was gerade ausgewählt ist. Nur beim Tippen in ein Textfeld und in Dialogen bleibt sie eine Leertaste.&lt;/li&gt;
+&lt;li&gt;Einstellungen ▸ Allgemein ▸ Beim Öffnen anzeigen hat die neue Wahl „Zuletzt geöffnet“: Luma startet dort, wo du aufgehört hast, etwa bei Alben, Künstlern, Songs, Playlists oder Statistiken. Ein einzelnes Album oder eine einzelne Playlist merkt sich Luma dabei nicht.&lt;/li&gt;
+&lt;li&gt;„Mehr erfahren“ in den Einstellungen und in den Fenstern zum Bearbeiten öffnet den passenden Artikel der Hilfe.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Mediathek und Playlists&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;„Songs hinzufügen“ ist jetzt ein Mac-Fenster: oben das Suchfeld und ein Sortiermenü, etwa „Zuletzt hinzugefügt“ für frisch eingelesene Songs, in jeder Zeile ein Häkchen, die Länge und „Schon in der Playlist“, unten die Anzahl. Esc bricht ab, Return fügt hinzu.&lt;/li&gt;
+&lt;li&gt;„Alle auswählen“ nimmt jetzt auch ohne Suche alle Songs der Mediathek, in der gezeigten Reihenfolge. Dasselbe gilt für „Alben auswählen“ in Sammlungen.&lt;/li&gt;
+&lt;li&gt;„Zur Playlist hinzufügen“ gibt es jetzt auch für ganze Playlists, im Menü einer Playlist und in der Seitenleiste. Songs, die schon drin sind, überspringt Luma. „Neue Playlist…“ macht daraus eine Kopie.&lt;/li&gt;
+&lt;li&gt;„Zur Playlist hinzufügen“ endet mit „Neue Playlist…“, auch wenn es noch keine Playlist gibt.&lt;/li&gt;
+&lt;li&gt;Unter dem letzten Song einer Albumseite stehen Erscheinungsdatum, Anzahl der Songs mit Spieldauer und Label oder Copyright aus den Tags. Das Genre steht jetzt immer im Kopf der Albumseite, der Schalter dafür entfällt.&lt;/li&gt;
+&lt;li&gt;Die Künstlerseite zeigt ein rundes Bild aus dem ersten Albumcover.&lt;/li&gt;
+&lt;li&gt;Der Hintergrund „Farbe“ ist dunkler und kräftiger, im Player und auf den Seiten.&lt;/li&gt;
+&lt;li&gt;Songs mit Clean-Tag zeigen ein C, so wie explizite Songs ein E. Alben, die Luma neu einliest, tragen ebenfalls ein Zeichen: E, wenn ein Song explizit ist, sonst C, wenn einer clean ist.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Schärfere Cover&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Cover aus deinen Musikdateien speichert Luma jetzt mit bis zu 2048 Pixeln statt höchstens 1024. So bleiben sie auch im Player über das ganze Fenster scharf.&lt;/li&gt;
+&lt;li&gt;Ältere Cover werden schärfer, sobald ihr Song läuft, ein paar Sekunden nach dem Start und nicht im Energiesparmodus. Cover, die du selbst gewählt hast, bleiben, wie sie sind.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Luma Transfer&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Das Fenster ist neu aufgebaut: Oben steht das Gerät, an das du sendest, mit der Verbindung (USB oder WLAN) und dem, was gerade passiert. Sind mehrere Geräte da, wählst du mit „Gerät wechseln“. Eine Karte zeigt den Fortschritt und am Ende das Ergebnis.&lt;/li&gt;
+&lt;li&gt;Die Titel stehen in den Gruppen Probleme, Zu senden und Abgeschlossen, jede lässt sich einklappen. Brichst du ab, kommen die noch nicht gesendeten Titel zurück nach „Zu senden“. „Rest senden“ macht dort weiter, „Erneut versuchen“ schickt fehlgeschlagene Titel noch einmal.&lt;/li&gt;
+&lt;li&gt;Jede Zeile zeigt, ob Lyrics und ein animiertes Cover mitgehen. Beim Drüberfahren stehen die Dateinamen da.&lt;/li&gt;
+&lt;li&gt;Dateien, die mit keinem Song mitgehen, stehen unter „Bleibt auf dem Mac“, jeweils mit dem Grund, etwa eine Lyrics-Datei ohne passenden Song.&lt;/li&gt;
+&lt;li&gt;Animierte Cover gehen mit ans iPhone, eins pro Albumordner, auch als GIF oder WebP. Ein Song, den du am Mac neu getaggt hast, geht noch einmal mit und wird auf dem iPhone aktualisiert, die Liste zeigt dann „Aktualisiert“. Beides braucht Luma 2.2 oder neuer auf dem iPhone.&lt;/li&gt;
+&lt;li&gt;Hängt dein iPhone am Kabel und ist zugleich im selben WLAN, steht es nur noch einmal da (ab Luma 2.1.3 auf dem iPhone).&lt;/li&gt;
+&lt;li&gt;Das Fenster gibt es in der App Luma Transfer und in Luma für Mac unter Ablage ▸ Mit Luma Transfer ans iPhone senden…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verbessert und behoben&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Pause, Überspringen und Stopp knacken nicht mehr: Luma blendet dabei in einem Augenblick aus.&lt;/li&gt;
+&lt;li&gt;Nach einer Pause spielt Luma genau dort weiter, wo du angehalten hast, statt ein kurzes Stück zu wiederholen.&lt;/li&gt;
+&lt;li&gt;Im Vollbild verschwinden Titel, Suchfeld und Tasten der Seiten nicht mehr unter einer leeren Leiste.&lt;/li&gt;
+&lt;li&gt;Unter „Zuletzt gesucht“ wird das Cover beim Drüberfahren zur Abspieltaste, wie bei den Suchtreffern.&lt;/li&gt;
+&lt;li&gt;Große Playlists: Tausende Songs auf einmal hinzuzufügen läuft im Hintergrund, Luma bleibt dabei bedienbar. Entfernen und Umsortieren gehen schneller, und Liken bremst nicht mehr, wenn es sehr große Playlists gibt. Daten importieren… spielt eine Sicherung mit großen Playlists deutlich schneller ein.&lt;/li&gt;
+&lt;li&gt;Songs und Genres: Liken und Pause stocken auch bei sehr großen Mediatheken nicht mehr.&lt;/li&gt;
+&lt;li&gt;Benennst du einen Albumordner um, behält das Album beim Aktualisieren seine Plätze in Sammlungen und das Cover, das du gewählt hast. Ändert sich der Albumkünstler, verschwindet der alte Künstler. Leere Künstler mit „0 Alben“ aus früheren Versionen räumt Luma beim nächsten Einlesen auf.&lt;/li&gt;
+&lt;li&gt;Kommt ein Tag in einer Datei doppelt vor, etwa zwei Künstler, gilt in allen Formaten der erste Wert.&lt;/li&gt;
+&lt;li&gt;Wechselst du in der Seitenleiste zu einem anderen Bereich der Mediathek, bleibt keine vorher geöffnete Seite mehr stehen.&lt;/li&gt;
+&lt;li&gt;Tasten in den Fenstern für Einstellungen, Lizenz oder Equalizer lösen keine Befehle des Hauptfensters mehr aus. Return im Lizenzfeld geht wieder.&lt;/li&gt;
+&lt;li&gt;Ist dein Mac auf eine Sprache eingestellt, die Luma nicht kann, etwa Italienisch oder Portugiesisch, erscheinen Luma und Luma Transfer auf Englisch statt auf Deutsch.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Luma Transfer bekommt in dieser Version das neue Fenster mit Lyrics und animierten Covern in der Liste, animierte Cover für das iPhone und Englisch für Sprachen, die es nicht kann.&lt;/p&gt;
+&lt;p&gt;Feedback und Fehler gerne über die &lt;a href="https://suenavus.com/luma/help/"&gt;Hilfeseite&lt;/a&gt;.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Miotares/luma-releases/releases/download/mac-v1.5.0/Luma-Transfer.dmg" length="2289770" type="application/octet-stream" sparkle:edSignature="VNcopx8xF2bHcLHZAzsK0UOhz/Fr9IlDKrMCD7XjVYNXml8PqMBjbvKoTrmpzyFpwGUSM1R3xpEqV13Ko6NCBg==" />
+    </item>
+    <item>
       <title>1.4.1</title>
       <pubDate>Fri, 20 Nov 2026 17:48:24 GMT</pubDate>
       <sparkle:version>416</sparkle:version>
