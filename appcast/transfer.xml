@@ -3,6 +3,88 @@
   <channel>
     <title>Luma Transfer</title>
     <item>
+      <title>2.0.0</title>
+      <pubDate>Tue, 08 Dec 2026 21:07:13 GMT</pubDate>
+      <sparkle:version>742</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;Luma for Mac 2.0&lt;/h2&gt;
+&lt;h3&gt;Artists and Genres&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Luma can split album artists like "Alice &amp;amp; Bob" into separate artists, and the album then shows up under each of them. Genres like "Rock, Pop" split the same way, and the song then shows up in each genre. Your files stay unchanged.&lt;/li&gt;
+&lt;li&gt;Turn both on under Settings ▸ Library ▸ Tags &amp;amp; Metadata. That's also where you set exceptions, such as a band with "&amp;amp;" in its name, and choose whether shared albums show up under every artist or only the first.&lt;/li&gt;
+&lt;li&gt;When a song names more artists, such as "Alice feat. Bob", it shows up under Features on Bob's artist page. A switch there moves between Albums and Features, and Play and Shuffle play the list shown. Luma only links artists who have albums of their own and never creates new ones.&lt;/li&gt;
+&lt;li&gt;When an album belongs to several artists, a song's menu and the player offer each of them on their own.&lt;/li&gt;
+&lt;li&gt;New sorting options under Settings ▸ Library ▸ Sorting: ignore "The" (The Beatles under B), use the sort tags from your files, and numbers after Z.&lt;/li&gt;
+&lt;li&gt;Genres get their own pattern covers in one shared palette. Turn off the song count on their tiles under Settings ▸ Appearance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Statistics&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Top Albums and Top Genres join the top songs and artists. Each list opens as a page of its own with every entry.&lt;/li&gt;
+&lt;li&gt;Below the lists, you see how much of your library you've played.&lt;/li&gt;
+&lt;li&gt;Statistics take their colors from your top artist's picture. Prefer neutral? Settings ▸ Appearance ▸ Statistics in Cover Colors.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Animated Covers&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Videos that don't end where they start now play forward and then backward instead of jumping back to the beginning. Luma spots this by itself for many videos, and you can set it with "Play Back and Forth" in an album's edit window.&lt;/li&gt;
+&lt;li&gt;The player shows tall 3:4 animated covers in full.&lt;/li&gt;
+&lt;li&gt;Very large videos, such as 8K or 120 frames per second, play from a smaller copy of at most 1080 pixels and 30 frames per second. That's easier on your Mac, and your file stays unchanged.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Appearance&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The "Plain" background now applies to the player too: no cover and no color behind it.&lt;/li&gt;
+&lt;li&gt;Liked can show as a heart or a star, under Settings ▸ Appearance ▸ Like Symbol.&lt;/li&gt;
+&lt;li&gt;Settings are regrouped, each one where it takes effect.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Improved and Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Opus and Ogg files show their exact length. Luma corrects songs it has already read in once, by itself.&lt;/li&gt;
+&lt;li&gt;Technical Details show where a song's lyrics come from.&lt;/li&gt;
+&lt;li&gt;Albums and artists sort faster, even in very large libraries.&lt;/li&gt;
+&lt;li&gt;The buy button under Settings ▸ License now shows the price. Luma for Mac is a one-time purchase of €29.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Luma Transfer has no changes in this version, only the new version number.&lt;/p&gt;
+&lt;p&gt;Feedback and bug reports are welcome on the &lt;a href="https://suenavus.com/luma/help/"&gt;help page&lt;/a&gt;.&lt;/p&gt;</description>
+      <description xml:lang="de">&lt;h2&gt;Luma für Mac 2.0&lt;/h2&gt;
+&lt;h3&gt;Künstler und Genres&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Album-Künstler wie „Alice &amp;amp; Bob“ kann Luma in einzelne Künstler trennen, das Album erscheint dann bei jedem. Genres wie „Rock, Pop“ trennt Luma ebenso, der Song erscheint dann in jedem Genre. Deine Dateien bleiben dabei unverändert.&lt;/li&gt;
+&lt;li&gt;Beides schaltest du unter Einstellungen ▸ Mediathek ▸ Tags &amp;amp; Metadaten ein. Dort legst du auch Ausnahmen fest, etwa eine Band mit „&amp;amp;“ im Namen, und wählst, ob gemeinsame Alben bei allen Künstlern oder nur beim ersten stehen.&lt;/li&gt;
+&lt;li&gt;Nennt ein Song weitere Künstler, etwa „Alice feat. Bob“, steht er auf Bobs Künstlerseite unter Features. Ein Umschalter wechselt dort zwischen Alben und Features, Abspielen und Zufällig spielen die gezeigte Liste. Luma verknüpft nur Künstler, die eigene Alben haben, und legt keine neuen an.&lt;/li&gt;
+&lt;li&gt;Ist ein Album mehreren Künstlern zugeordnet, bieten das Menü eines Songs und der Player jeden davon einzeln an.&lt;/li&gt;
+&lt;li&gt;Neue Sortierung unter Einstellungen ▸ Mediathek ▸ Sortierung: „The“ ignorieren (The Beatles unter B), Sortier-Tags aus deinen Dateien verwenden und Zahlen nach Z.&lt;/li&gt;
+&lt;li&gt;Genres haben eigene Muster-Cover in einer gemeinsamen Farbpalette. Die Songanzahl auf den Kacheln schaltest du unter Einstellungen ▸ Darstellung aus.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Statistiken&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Top Alben und Top Genres kommen zu den Top Songs und Künstlern dazu. Jede Liste öffnet sich als eigene Seite mit allen Einträgen.&lt;/li&gt;
+&lt;li&gt;Unter den Listen steht, wie viel deiner Mediathek du schon gehört hast.&lt;/li&gt;
+&lt;li&gt;Die Statistiken nehmen die Farben vom Bild deines Top-Künstlers. Lieber neutral: Einstellungen ▸ Darstellung ▸ Statistiken in Cover-Farben.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Animierte Cover&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Videos, die nicht dort enden, wo sie anfangen, laufen vorwärts und dann rückwärts statt mit einem Sprung zurück zum Anfang. Luma erkennt das bei vielen Videos selbst, im Fenster zum Bearbeiten eines Albums stellst du es mit „Hin und zurück abspielen“ ein.&lt;/li&gt;
+&lt;li&gt;Animierte Cover im Hochformat 3:4 zeigt der Player ganz.&lt;/li&gt;
+&lt;li&gt;Sehr große Videos, etwa in 8K oder mit 120 Bildern pro Sekunde, spielt Luma aus einer kleineren Kopie mit höchstens 1080 Pixeln und 30 Bildern pro Sekunde. Das schont den Mac, deine Datei bleibt unverändert.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Darstellung&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Der Hintergrund „Schlicht“ gilt jetzt auch im Player: kein Cover und keine Farbe dahinter.&lt;/li&gt;
+&lt;li&gt;Liked zeigt Luma wahlweise als Herz oder als Stern, unter Einstellungen ▸ Darstellung ▸ Like-Symbol.&lt;/li&gt;
+&lt;li&gt;Die Einstellungen sind neu geordnet, jeweils dort, wo eine Einstellung wirkt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verbessert und behoben&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Opus- und Ogg-Dateien zeigen ihre genaue Länge. Bereits eingelesene Songs korrigiert Luma einmal von selbst.&lt;/li&gt;
+&lt;li&gt;Die Technischen Details zeigen, woher die Lyrics eines Songs kommen.&lt;/li&gt;
+&lt;li&gt;Alben und Künstler sortieren schneller, auch in sehr großen Mediatheken.&lt;/li&gt;
+&lt;li&gt;Der Kaufknopf unter Einstellungen ▸ Lizenz zeigt jetzt den Preis. Luma für Mac kostet einmalig 29 €.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Luma Transfer bekommt in dieser Version keine Änderungen, nur die neue Versionsnummer.&lt;/p&gt;
+&lt;p&gt;Feedback und Fehler gerne über die &lt;a href="https://suenavus.com/luma/help/"&gt;Hilfeseite&lt;/a&gt;.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Miotares/luma-releases/releases/download/mac-v2.0.0/Luma-Transfer.dmg" length="2389113" type="application/octet-stream" sparkle:edSignature="SzmHITegg8FUJFTwmZu6c8SxMgdoRX3M3/KJ5fRfHTkgoVrWqF5rfZY5NYUVj7RiC3eP8OUxGsXAYbeRJ4wyBQ==" />
+    </item>
+    <item>
       <title>1.5.0</title>
       <pubDate>Sat, 28 Nov 2026 20:05:40 GMT</pubDate>
       <sparkle:version>533</sparkle:version>
